@@ -1,0 +1,10 @@
+/.vs
+/Binaries
+/ItemPicker_CoomzyRevival/obj
+/NowPlaying/bin
+/NowPlaying/.vs
+/NowPlaying/obj
+UpgradeLog.htm
+WorkshopInfo.txt
+/ItemPicker_CoomzyRevival/.vs
+*.dll

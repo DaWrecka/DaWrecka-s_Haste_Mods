@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003" DependsOnTargets="ProcessSteamLibraryPaths">
+	<PropertyGroup>
+		<GameName>Haste</GameName>
+		<DataFolder>Haste_Data</DataFolder>
+		<DefineConstants></DefineConstants>
+		<PluginLoaderPath>BepInEx\plugins</PluginLoaderPath>
+		<ReferencePath>$(GameDir)\BepInEx\core\;$(GameDir)\$(PluginLoaderPath)\</ReferencePath>
+		<OutputPath>$(GameDir)\$(PluginLoaderPath)\$(AssemblyName)\</OutputPath>
+		<ModBaseDir>$(GameDir)\$(PluginLoaderPath)</ModBaseDir>
+		<AllowUnsafeBlocks>True</AllowUnsafeBlocks>
+		<PlatformTarget>x64</PlatformTarget>
+		<Optimize>true</Optimize>
+		<LangVersion>latest</LangVersion>
+		<EnableHarmony>true</EnableHarmony>
+		<EnableSettingsLib>true</EnableSettingsLib>
+	</PropertyGroup>
+</Project>
